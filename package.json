@@ -1,0 +1,11 @@
+{
+  "name": "@ipafuse/ipa-inspector",
+  "version": "0.1.0",
+  "description": "Read an IPA's Info.plist in the browser without uploading it.",
+  "type": "module",
+  "main": "dist/ipa-inspector.js",
+  "files": ["dist", "src", "index.html", "README.md", "LICENSE"],
+  "license": "MIT",
+  "homepage": "https://ipafuse.com/en/tools/ipa-inspector",
+  "keywords": ["ipa", "ios", "info-plist", "sideloading", "bundle-id"]
+}
