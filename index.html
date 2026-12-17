@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; img-src 'self' data:">
+<title>IPA Inspector</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; color: #1d2433; }
+  label.drop { display: block; border: 2px dashed #9aa6bd; border-radius: 12px; padding: 2rem 1rem; text-align: center; cursor: pointer; }
+  label.drop.over { border-color: #2563eb; background: #eff4ff; }
+  input[type=file] { display: none; }
+  table { border-collapse: collapse; width: 100%; margin-top: 1rem; }
+  th, td { text-align: left; padding: .4rem .5rem; border-bottom: 1px solid #e3e7ef; vertical-align: top; }
+  th { width: 40%; font-weight: 600; }
+  .muted { color: #5b6476; font-size: .9rem; }
+  .error { color: #b42318; }
+  h2 { font-size: 1.05rem; margin-top: 1.5rem; }
+</style>
+</head>
+<body>
+<h1>IPA Inspector</h1>
+<p>Read an IPA's app name, bundle ID, version and minimum iOS version. Everything runs in this page; the file is not uploaded.</p>
+<label class="drop" id="drop">Choose an .ipa file or drop it here<input id="file" type="file" accept=".ipa,application/octet-stream"></label>
+<p class="muted">Network access is blocked for this page by its Content-Security-Policy (<code>connect-src 'none'</code>).</p>
+<div id="out" aria-live="polite"></div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
